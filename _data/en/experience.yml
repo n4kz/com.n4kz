@@ -6,15 +6,15 @@ items:
     about: >
       Designed and implemented a modular architecture for the company's apps. Developed
       a custom UIKit. Successfully executed a migration strategy to transition legacy apps
-      to the new architecture. Established and streamlined release management process.
-      Adopted Firebase platform for A/B testing, analytics, push-notifications
+      to the new architecture. Established and streamlined the release management process.
+      Adopted Firebase for A/B testing, analytics, push notifications,
       and remote configuration.
 
   - dates: Feb 2020 &ndash; Dec 2020
     place: WSM Group, MuseScore
     title: Mobile Development Team Leader
     about: >
-      Refactored existing React Native app. Improved architecture, fault tolerance and
+      Refactored the existing React Native app. Improved architecture, fault tolerance, and
       performance. Rethought the release process and adopted best quality assurance
       practices. Refined UI consistency and improved UX.
 
@@ -23,17 +23,17 @@ items:
     place: Netology-group, foxford.ru
     title: Head of Mobile Development
     about: >
-      Improved development process by adopting Scrum, CI/CD, e2e-testing.
+      Improved the development process by adopting Scrum, CI/CD, and e2e testing.
       Redesigned the company's apps and reimplemented them using React Native
-      according to current UX trends. Adopted Firebase platform for
-      A/B testing, analytics, push-notifications and remote configuration.
+      according to current UX trends. Adopted Firebase for
+      A/B testing, analytics, push notifications, and remote configuration.
 
   -
     dates: Dec 2015 &ndash; Jul 2016
     place: Publishing House &laquo;September 1st&raquo;
     title: Full-Stack Developer
     about: >
-      Designed, developed, tested and launched digital textbook store,
+      Designed, developed, tested, and launched a digital textbook store,
       integrated with Drofa and Prosveshchenie publishing houses and their apps.
 
   -
@@ -41,39 +41,39 @@ items:
     place: Publishing House Prosveshchenie
     title: Mobile Development Team Leader
     about: >
-      Designed, developed, tested and launched license-management and
+      Designed, developed, tested, and launched a license-management and
       content-distribution system for digital textbooks. Developed and
-      launched iOS app for digital textbook. Managed Android and Windows
-      app development. Designed and implemented DRM system.
+      launched an iOS app for digital textbooks. Managed Android and Windows
+      app development. Designed and implemented a DRM system.
 
   -
     dates: Apr 2014 &ndash; Dec 2014
     place: Eruditor Group, profi.ru
     title: Senior Backend Developer
     about: >
-      Optimized, refactored and supported existing data-processing system.
+      Optimized, refactored, and supported the existing data-processing system.
 
   -
     dates: Sep 2013 &ndash; Mar 2014
     place: Nemo Group, nemo.tv
     title: Senior Frontend Developer
     about: >
-      SmartTV application development.
+      Smart TV application development.
 
   -
     dates: Apr 2012 &ndash; Mar 2013
     place: SUP Media, livejournal.com
     title: Senior Frontend Developer
     about: >
-      Refactored templating system, improved overall system architecture and
-      performance. Refactored inbox (internal site messaging system) and
-      re-implemented frontend with new design.
+      Refactored the templating system, improved overall system architecture and
+      performance. Refactored the inbox (internal site messaging system) and
+      reimplemented the frontend with the new design.
 
   -
     dates: Oct 2011 &ndash; Apr 2012
     place: SUP Media, livejournal.com
     title: Junior Backend Developer
     about: >
-      Refactored and optimized commenting system, significantly improved site
+      Refactored and optimized the commenting system, significantly improved the site's
       performance.
 
